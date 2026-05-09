@@ -1,13 +1,13 @@
 -- Instalación general ordenada
 
-@types.sql
-@tablas.sql
-@sequences.sql
-@constraints.sql
-@indexes.sql
-@views.sql
-@packages.sql
-@procedures_functions.sql
-@triggers.sql
-@inserts.sql
-@otros.sql
+@/scripts/sql_organizado/types.sql
+@/scripts/sql_organizado/tablas.sql
+@/scripts/sql_organizado/sequences.sql
+@/scripts/sql_organizado/constraints.sql
+@/scripts/sql_organizado/indexes.sql
+@/scripts/sql_organizado/views.sql
+@/scripts/sql_organizado/packages.sql
+@/scripts/sql_organizado/procedures_functions.sql
+@/scripts/sql_organizado/triggers.sql
+@/scripts/sql_organizado/inserts.sql
+@/scripts/sql_organizado/otros.sql

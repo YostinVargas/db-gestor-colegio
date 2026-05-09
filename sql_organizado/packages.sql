@@ -4,7 +4,7 @@
 --------------------------------------------------------
 --  DDL for Package OPERACIONES
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PACKAGE "DEV_FINAL"."OPERACIONES" AS 
+  CREATE OR REPLACE EDITIONABLE PACKAGE "USR_GESTOREST"."OPERACIONES" AS 
   /* TODO enter package declarations (types, exceptions, methods etc) here */
 PROCEDURE sp_op_actualizar_asistencia (
     p_id_asistencia      IN tbl_asistencia.id_asistencia%TYPE,
@@ -231,7 +231,7 @@ END operaciones;
 --------------------------------------------------------
 --  DDL for Package Body OPERACIONES
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PACKAGE BODY "DEV_FINAL"."OPERACIONES" AS
+  CREATE OR REPLACE EDITIONABLE PACKAGE BODY "USR_GESTOREST"."OPERACIONES" AS
 PROCEDURE sp_op_actualizar_asistencia (
     p_id_asistencia      IN tbl_asistencia.id_asistencia%TYPE,
     p_id_tipo_asistencia IN tbl_asistencia.id_tipo_asistencia%TYPE,

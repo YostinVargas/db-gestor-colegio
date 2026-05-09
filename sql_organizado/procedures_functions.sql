@@ -4,7 +4,7 @@
 --------------------------------------------------------
 --  DDL for Procedure SP_ACTUALIZAR_ASISTENCIA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_ACTUALIZAR_ASISTENCIA" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_ACTUALIZAR_ASISTENCIA" (
     p_id_asistencia        IN tbl_asistencia.id_asistencia%TYPE,
     p_id_tipo_asistencia   IN tbl_asistencia.id_tipo_asistencia%TYPE,
     p_respuesta            OUT NUMBER
@@ -35,7 +35,7 @@ END SP_ACTUALIZAR_ASISTENCIA;
 --------------------------------------------------------
 --  DDL for Procedure SP_ACTUALIZAR_DIVISION
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_ACTUALIZAR_DIVISION" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_ACTUALIZAR_DIVISION" (
     p_id_division  IN tbl_division.id_division%TYPE,
     p_nombre         IN tbl_materia.nombre%TYPE,
     p_respuesta      OUT NUMBER
@@ -56,7 +56,7 @@ END SP_ACTUALIZAR_DIVISION;
 --------------------------------------------------------
 --  DDL for Procedure SP_ACTUALIZAR_ESTUDIANTE
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_ACTUALIZAR_ESTUDIANTE" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_ACTUALIZAR_ESTUDIANTE" (
     p_id_estudiante  IN tbl_estudiante.id_estudiante%TYPE,
     p_identificacion IN tbl_estudiante.identificacion%TYPE,
     p_nombre         IN tbl_estudiante.nombre%TYPE,
@@ -87,7 +87,7 @@ END sp_actualizar_estudiante;
 --------------------------------------------------------
 --  DDL for Procedure SP_ACTUALIZAR_ESTUDIANTE_SECCION
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_ACTUALIZAR_ESTUDIANTE_SECCION" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_ACTUALIZAR_ESTUDIANTE_SECCION" (
     p_id_estudiante               IN tbl_estudiante.id_estudiante%TYPE,
     p_id_seccion_lectiva_division IN tbl_seccion_lectiva_division.id_seccion_lectiva_division%TYPE,
     p_respuesta                   OUT NUMBER
@@ -129,7 +129,7 @@ END sp_actualizar_estudiante_seccion;
 --------------------------------------------------------
 --  DDL for Procedure SP_ACTUALIZAR_MATERIA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_ACTUALIZAR_MATERIA" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_ACTUALIZAR_MATERIA" (
     p_id_materia  IN tbl_materia.id_materia%TYPE,
     p_nombre         IN tbl_materia.nombre%TYPE,
     p_detalle      IN tbl_materia.detalle%TYPE,
@@ -156,7 +156,7 @@ END sp_actualizar_materia;
 --------------------------------------------------------
 --  DDL for Procedure SP_ACTUALIZAR_PROFESOR
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_ACTUALIZAR_PROFESOR" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_ACTUALIZAR_PROFESOR" (
     p_id_profesor  IN tbl_profesor.id_profesor%TYPE,
     p_identificacion IN tbl_profesor.identificacion%TYPE,
     p_nombre         IN tbl_profesor.nombre%TYPE,
@@ -187,7 +187,7 @@ END sp_actualizar_profesor;
 --------------------------------------------------------
 --  DDL for Procedure SP_ACTUALIZAR_PROFESOR_MATERIA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_ACTUALIZAR_PROFESOR_MATERIA" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_ACTUALIZAR_PROFESOR_MATERIA" (
     p_id_profesor IN tbl_profesor.id_profesor%TYPE,
     p_id_materia IN tbl_materia.id_materia%TYPE,
     p_respuesta          OUT NUMBER
@@ -224,7 +224,7 @@ END SP_ACTUALIZAR_PROFESOR_MATERIA;
 --------------------------------------------------------
 --  DDL for Procedure SP_ACTUALIZAR_REPORTE
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_ACTUALIZAR_REPORTE" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_ACTUALIZAR_REPORTE" (
     p_id_reporte   IN tbl_reporte.id_reporte%TYPE,
     p_id_leccion   IN tbl_reporte.id_leccion%TYPE,
     p_fecha        IN tbl_reporte.fecha%TYPE,
@@ -258,7 +258,7 @@ END SP_ACTUALIZAR_REPORTE;
 --------------------------------------------------------
 --  DDL for Procedure SP_CONSULTAR_ASISTENCIA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_CONSULTAR_ASISTENCIA" ( 
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_CONSULTAR_ASISTENCIA" ( 
     p_id_asistencia IN tbl_asistencia.id_asistencia%TYPE,
     p_respuesta OUT SYS_REFCURSOR
 ) AS 
@@ -293,7 +293,7 @@ END SP_CONSULTAR_ASISTENCIA;
 --------------------------------------------------------
 --  DDL for Procedure SP_CONSULTAR_DIVISION
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_CONSULTAR_DIVISION" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_CONSULTAR_DIVISION" (
     p_id_division IN tbl_division.id_division%TYPE,
     p_respuesta  OUT SYS_REFCURSOR
 ) AS
@@ -306,7 +306,7 @@ END sp_consultar_division;
 --------------------------------------------------------
 --  DDL for Procedure SP_CONSULTAR_DIVISIONES_SECCION_LECTIVA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_CONSULTAR_DIVISIONES_SECCION_LECTIVA" 
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_CONSULTAR_DIVISIONES_SECCION_LECTIVA" 
 (
   p_id_seccion_lectiva IN tbl_seccion_lectiva.id_seccion_lectiva%TYPE,
   p_respuesta OUT SYS_REFCURSOR 
@@ -325,7 +325,7 @@ END SP_CONSULTAR_DIVISIONES_SECCION_LECTIVA;
 --------------------------------------------------------
 --  DDL for Procedure SP_CONSULTAR_ESTUDIANTE
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_CONSULTAR_ESTUDIANTE" 
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_CONSULTAR_ESTUDIANTE" 
 (
   p_id_estudiante IN tbl_estudiante.id_estudiante%TYPE,
   p_respuesta OUT SYS_REFCURSOR
@@ -347,7 +347,7 @@ END SP_CONSULTAR_ESTUDIANTE;
 --------------------------------------------------------
 --  DDL for Procedure SP_CONSULTAR_HORARIO
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_CONSULTAR_HORARIO" 
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_CONSULTAR_HORARIO" 
 (
   p_id_horario IN tbl_horario.id_horario%TYPE,
   p_respuesta OUT SYS_REFCURSOR
@@ -378,7 +378,7 @@ END SP_CONSULTAR_HORARIO;
 --------------------------------------------------------
 --  DDL for Procedure SP_CONSULTAR_HORARIO_POR_SECCION_LECTIVA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_CONSULTAR_HORARIO_POR_SECCION_LECTIVA" 
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_CONSULTAR_HORARIO_POR_SECCION_LECTIVA" 
 (
   p_id_seccion_lectiva IN tbl_seccion_lectiva.id_seccion_lectiva%TYPE,
   p_respuesta OUT SYS_REFCURSOR
@@ -409,7 +409,7 @@ END SP_CONSULTAR_HORARIO_POR_SECCION_LECTIVA;
 --------------------------------------------------------
 --  DDL for Procedure SP_CONSULTAR_LECCION
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_CONSULTAR_LECCION" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_CONSULTAR_LECCION" (
     p_id_leccion IN tbl_leccion.id_leccion%TYPE,
     p_respuesta  OUT SYS_REFCURSOR
 ) AS
@@ -449,7 +449,7 @@ END sp_consultar_leccion;
 --------------------------------------------------------
 --  DDL for Procedure SP_CONSULTAR_MATERIA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_CONSULTAR_MATERIA" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_CONSULTAR_MATERIA" (
     p_id_materia IN tbl_materia.id_materia%TYPE,
     p_respuesta  OUT SYS_REFCURSOR
 ) AS
@@ -462,7 +462,7 @@ END sp_consultar_materia;
 --------------------------------------------------------
 --  DDL for Procedure SP_CONSULTAR_PROFESOR
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_CONSULTAR_PROFESOR" 
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_CONSULTAR_PROFESOR" 
 (
   p_id_profesor IN tbl_profesor.id_profesor%TYPE,
   p_respuesta OUT SYS_REFCURSOR
@@ -484,7 +484,7 @@ END SP_CONSULTAR_PROFESOR;
 --------------------------------------------------------
 --  DDL for Procedure SP_CONSULTAR_PROFESOR_POR_MATERIA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_CONSULTAR_PROFESOR_POR_MATERIA" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_CONSULTAR_PROFESOR_POR_MATERIA" (
     p_id_materia IN tbl_materia.id_materia%TYPE,
     p_resultado  OUT SYS_REFCURSOR
 ) AS
@@ -508,7 +508,7 @@ END SP_CONSULTAR_PROFESOR_POR_MATERIA;
 --------------------------------------------------------
 --  DDL for Procedure SP_CONSULTAR_REPORTE
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_CONSULTAR_REPORTE" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_CONSULTAR_REPORTE" (
     p_id_reporte IN tbl_reporte.id_reporte%TYPE,
     p_respuesta  OUT SYS_REFCURSOR
 ) AS
@@ -550,7 +550,7 @@ END SP_CONSULTAR_REPORTE;
 --------------------------------------------------------
 --  DDL for Procedure SP_CONSULTAR_SECCION
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_CONSULTAR_SECCION" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_CONSULTAR_SECCION" (
     p_id_seccion IN tbl_seccion.id_seccion%TYPE,
     p_respuesta OUT SYS_REFCURSOR
 ) AS 
@@ -571,7 +571,7 @@ END SP_CONSULTAR_SECCION;
 --------------------------------------------------------
 --  DDL for Procedure SP_GUARDAR_DIVISION
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_GUARDAR_DIVISION" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_GUARDAR_DIVISION" (
     p_nombre         IN tbl_division.nombre%TYPE,
     p_respuesta      OUT NUMBER
 ) AS
@@ -589,7 +589,7 @@ END sp_guardar_division;
 --------------------------------------------------------
 --  DDL for Procedure SP_GUARDAR_ESTUDIANTE
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_GUARDAR_ESTUDIANTE" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_GUARDAR_ESTUDIANTE" (
     p_identificacion     IN tbl_estudiante.identificacion%TYPE,
     p_nombre             IN tbl_estudiante.nombre%TYPE,
     p_apellido           IN tbl_estudiante.apellido%TYPE,
@@ -642,7 +642,7 @@ END sp_guardar_estudiante;
 --------------------------------------------------------
 --  DDL for Procedure SP_GUARDAR_HORARIO
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_GUARDAR_HORARIO" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_GUARDAR_HORARIO" (
     p_id_seccion_lectiva IN  tbl_horario.id_seccion_lectiva%TYPE,
     p_id_horario         OUT tbl_horario.id_horario%TYPE,
     p_respuesta          OUT NUMBER
@@ -678,7 +678,7 @@ END SP_GUARDAR_HORARIO;
 --------------------------------------------------------
 --  DDL for Procedure SP_GUARDAR_LECCIONES_HORARIO
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_GUARDAR_LECCIONES_HORARIO" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_GUARDAR_LECCIONES_HORARIO" (
     p_lecciones  IN  T_LECCION_TAB,
     p_conflictos OUT T_CONFLICTO_TAB,
     p_respuesta  OUT NUMBER
@@ -755,7 +755,7 @@ END SP_GUARDAR_LECCIONES_HORARIO;
 --------------------------------------------------------
 --  DDL for Procedure SP_GUARDAR_MATERIA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_GUARDAR_MATERIA" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_GUARDAR_MATERIA" (
     p_nombre         IN tbl_materia.nombre%TYPE,
     p_detalle      IN tbl_materia.detalle%TYPE,
     p_estado         IN tbl_materia.estado%TYPE,
@@ -781,7 +781,7 @@ END sp_guardar_materia;
 --------------------------------------------------------
 --  DDL for Procedure SP_GUARDAR_PROFESOR
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_GUARDAR_PROFESOR" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_GUARDAR_PROFESOR" (
     p_identificacion IN tbl_profesor.identificacion%TYPE,
     p_nombre         IN tbl_profesor.nombre%TYPE,
     p_apellido      IN tbl_profesor.apellido%TYPE,
@@ -831,7 +831,7 @@ END sp_guardar_profesor;
 --------------------------------------------------------
 --  DDL for Procedure SP_GUARDAR_PROFESOR_MATERIA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_GUARDAR_PROFESOR_MATERIA" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_GUARDAR_PROFESOR_MATERIA" (
     p_id_profesor   IN tbl_profesor.id_profesor%TYPE,
     p_id_materia    IN tbl_materia.id_materia%TYPE,
     p_respuesta     OUT NUMBER
@@ -867,7 +867,7 @@ END SP_GUARDAR_PROFESOR_MATERIA;
 --------------------------------------------------------
 --  DDL for Procedure SP_GUARDAR_REPORTE
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_GUARDAR_REPORTE" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_GUARDAR_REPORTE" (
     p_id_leccion          IN tbl_leccion.id_leccion%TYPE,
     p_fecha               IN tbl_reporte.fecha%TYPE,
     p_lote_asistencias    IN T_ASISTENCIA_TAB,  -- tipo tabla de registros con id_estudiante_seccion, id_tipo_asistencia
@@ -908,7 +908,7 @@ END SP_GUARDAR_REPORTE;
 --------------------------------------------------------
 --  DDL for Procedure SP_GUARDAR_SECCION
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_GUARDAR_SECCION" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_GUARDAR_SECCION" (
     p_id_numero_seccion IN tbl_seccion.id_numero_seccion%TYPE,
     p_id_grado          IN tbl_seccion.id_grado%TYPE,
     p_respuesta         OUT NUMBER
@@ -943,7 +943,7 @@ END SP_GUARDAR_SECCION;
 --------------------------------------------------------
 --  DDL for Procedure SP_GUARDAR_SECCIONES_LECTIVAS
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_GUARDAR_SECCIONES_LECTIVAS" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_GUARDAR_SECCIONES_LECTIVAS" (
     p_anio      IN tbl_seccion_lectiva.año%TYPE,
     p_secciones IN t_id_seccion_tab,
     p_respuesta OUT NUMBER
@@ -982,7 +982,7 @@ END;
 --------------------------------------------------------
 --  DDL for Procedure SP_GUARDAR_TIPO_ASISTENCIA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_GUARDAR_TIPO_ASISTENCIA" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_GUARDAR_TIPO_ASISTENCIA" (
     p_nombre    IN tbl_tipo_asistencia.nombre%TYPE,
     p_respuesta OUT NUMBER
 ) AS
@@ -999,7 +999,7 @@ END sp_guardar_tipo_asistencia;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_ASISTENCIA_POR_REPORTE
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_ASISTENCIA_POR_REPORTE" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_ASISTENCIA_POR_REPORTE" (
     p_id_reporte IN tbl_reporte.id_reporte%TYPE,
     p_respuesta  OUT SYS_REFCURSOR
 ) AS
@@ -1023,7 +1023,7 @@ END SP_LISTAR_ASISTENCIA_POR_REPORTE;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_BLOQUE_HORARIO
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_BLOQUE_HORARIO" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_BLOQUE_HORARIO" (
   p_respuesta OUT SYS_REFCURSOR
 ) AS 
 BEGIN
@@ -1039,7 +1039,7 @@ END SP_LISTAR_BLOQUE_HORARIO;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_DIA_SEMANA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_DIA_SEMANA" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_DIA_SEMANA" (
     p_respuesta OUT SYS_REFCURSOR
 ) AS
 BEGIN
@@ -1053,7 +1053,7 @@ END sp_listar_dia_semana;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_DIVISION
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_DIVISION" 
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_DIVISION" 
 (
   p_respuesta OUT SYS_REFCURSOR 
 ) AS 
@@ -1066,7 +1066,7 @@ END SP_LISTAR_division;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_ESTUDIANTE
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_ESTUDIANTE" 
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_ESTUDIANTE" 
 (
   p_respuesta OUT SYS_REFCURSOR 
 ) AS 
@@ -1088,7 +1088,7 @@ END SP_LISTAR_ESTUDIANTE;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_ESTUDIANTE_POR_SECCION_LECTIVA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_ESTUDIANTE_POR_SECCION_LECTIVA" 
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_ESTUDIANTE_POR_SECCION_LECTIVA" 
 (
   p_id_seccion_lectiva IN tbl_seccion_lectiva.id_seccion_lectiva%TYPE,
   p_respuesta OUT SYS_REFCURSOR 
@@ -1116,7 +1116,7 @@ END SP_LISTAR_ESTUDIANTE_POR_SECCION_LECTIVA;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_GRADO
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_GRADO" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_GRADO" (
  p_respuesta OUT SYS_REFCURSOR
 ) AS 
 BEGIN
@@ -1128,7 +1128,7 @@ END SP_LISTAR_GRADO;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_HORARIO
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_HORARIO" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_HORARIO" (
     p_respuesta OUT SYS_REFCURSOR
 )
 AS
@@ -1160,7 +1160,7 @@ END SP_LISTAR_HORARIO;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_LECCION
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_LECCION" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_LECCION" (
     p_respuesta OUT SYS_REFCURSOR
 ) AS
 BEGIN
@@ -1207,7 +1207,7 @@ END;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_LECCION_POR_PROFESOR
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_LECCION_POR_PROFESOR" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_LECCION_POR_PROFESOR" (
     p_id_profesor IN tbl_profesor.id_profesor%TYPE,
     p_respuesta OUT SYS_REFCURSOR
 ) AS
@@ -1240,7 +1240,7 @@ END SP_LISTAR_LECCION_POR_PROFESOR;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_MATERIA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_MATERIA" 
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_MATERIA" 
 (
   p_respuesta OUT SYS_REFCURSOR 
 ) AS 
@@ -1253,7 +1253,7 @@ END SP_LISTAR_materia;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_NUMERO_SECCION
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_NUMERO_SECCION" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_NUMERO_SECCION" (
  p_respuesta OUT SYS_REFCURSOR
 ) AS 
 BEGIN
@@ -1265,7 +1265,7 @@ END SP_LISTAR_NUMERO_SECCION;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_PROFESOR
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_PROFESOR" 
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_PROFESOR" 
 (
   p_respuesta OUT SYS_REFCURSOR 
 ) AS 
@@ -1287,7 +1287,7 @@ END SP_LISTAR_PROFESOR;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_PROFESOR_MATERIA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_PROFESOR_MATERIA" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_PROFESOR_MATERIA" (
     p_resultado OUT SYS_REFCURSOR
 ) AS
 BEGIN
@@ -1310,7 +1310,7 @@ END SP_LISTAR_PROFESOR_MATERIA;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_REPORTE
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_REPORTE" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_REPORTE" (
     p_respuesta  OUT SYS_REFCURSOR
 ) AS
 BEGIN
@@ -1339,7 +1339,7 @@ END SP_LISTAR_REPORTE;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_SECCION
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_SECCION" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_SECCION" (
     p_respuesta OUT SYS_REFCURSOR
 ) AS 
 BEGIN
@@ -1351,7 +1351,7 @@ END SP_LISTAR_SECCION;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_SECCION_LECTIVA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_SECCION_LECTIVA" (
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_SECCION_LECTIVA" (
     p_respuesta OUT SYS_REFCURSOR
 ) AS
 BEGIN
@@ -1370,7 +1370,7 @@ END sp_listar_seccion_lectiva;
 --------------------------------------------------------
 --  DDL for Procedure SP_LISTAR_TIPO_ASISTENCIA
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE PROCEDURE "DEV_FINAL"."SP_LISTAR_TIPO_ASISTENCIA" 
+  CREATE OR REPLACE EDITIONABLE PROCEDURE "USR_GESTOREST"."SP_LISTAR_TIPO_ASISTENCIA" 
 (
   p_respuesta OUT SYS_REFCURSOR 
 ) AS 
@@ -1383,7 +1383,7 @@ END SP_LISTAR_TIPO_Asistencia;
 --------------------------------------------------------
 --  DDL for Function FN_EXISTE_ESTUDIANTE
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE FUNCTION "DEV_FINAL"."FN_EXISTE_ESTUDIANTE" (
+  CREATE OR REPLACE EDITIONABLE FUNCTION "USR_GESTOREST"."FN_EXISTE_ESTUDIANTE" (
     p_identificacion IN tbl_estudiante.identificacion%TYPE
 ) RETURN tbl_estudiante.id_estudiante%TYPE IS
     v_id_estudiante tbl_estudiante.id_estudiante%TYPE;
@@ -1402,7 +1402,7 @@ END fn_existe_estudiante;
 --------------------------------------------------------
 --  DDL for Function FN_EXISTE_PROFESOR
 --------------------------------------------------------
-  CREATE OR REPLACE EDITIONABLE FUNCTION "DEV_FINAL"."FN_EXISTE_PROFESOR" (
+  CREATE OR REPLACE EDITIONABLE FUNCTION "USR_GESTOREST"."FN_EXISTE_PROFESOR" (
     p_identificacion IN tbl_profesor.identificacion%TYPE
 ) RETURN tbl_profesor.id_profesor%TYPE IS
     v_id_profesor tbl_profesor.id_profesor%TYPE;

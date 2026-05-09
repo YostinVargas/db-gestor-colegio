@@ -10,7 +10,7 @@ SET TERMOUT ON
 SET SERVEROUTPUT ON SIZE 1000000
 
 REM Ejecuta el instalador ordenado que llama a cada script del proyecto.
-@sql_organizado/install_all.sql
+@/scripts/sql_organizado/install_all.sql
 
 PROMPT ------------------------------------------------------------
 PROMPT Instalación completa del proyecto Oracle finalizada.
