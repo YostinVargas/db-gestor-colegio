@@ -21,7 +21,8 @@ BEGIN
         RETURN;
     END IF;
     -- Actualizar el tipo de asistencia
-    UPDATE tbl_asistencia
+    UPDATE tbl_asistencia 
+    SET id_tipo_asistencia = p_id_tipo_asistencia
     WHERE id_asistencia = p_id_asistencia;
     p_respuesta := 1; -- Éxito
 EXCEPTION
@@ -41,7 +42,7 @@ END SP_ACTUALIZAR_ASISTENCIA;
     p_respuesta      OUT NUMBER
 ) AS 
 BEGIN
-UPDATE tbl_division
+UPDATE tbl_division SET
         nombre = p_nombre
     WHERE
         id_division = p_id_division;
@@ -67,7 +68,7 @@ END SP_ACTUALIZAR_DIVISION;
     p_respuesta      OUT NUMBER
 ) AS
 BEGIN
-    UPDATE tbl_estudiante
+    UPDATE tbl_estudiante SET
         identificacion = p_identificacion,
         nombre = p_nombre,
         apellido = p_apellido,
@@ -103,7 +104,8 @@ BEGIN
     FETCH FIRST 1 ROWS ONLY;
     -- Si existe, comparar la sección
     IF v_id_actual != p_id_seccion_lectiva_division THEN
-        UPDATE tbl_estudiante_seccion
+        UPDATE tbl_estudiante_seccion SET
+            id_seccion_lectiva_division = p_id_seccion_lectiva_division
         WHERE id_estudiante = p_id_estudiante;
         p_respuesta := 2; -- Cambio de sección
     ELSE
@@ -138,7 +140,7 @@ END sp_actualizar_estudiante_seccion;
     p_respuesta      OUT NUMBER
 ) AS
 BEGIN
-    UPDATE tbl_materia
+    UPDATE tbl_materia SET
         nombre = p_nombre,
         detalle = p_detalle,
         estado = p_estado,
@@ -167,7 +169,7 @@ END sp_actualizar_materia;
     p_respuesta      OUT NUMBER
 ) AS
 BEGIN
-    UPDATE tbl_profesor
+    UPDATE tbl_profesor SET
         identificacion = p_identificacion,
         nombre = p_nombre,
         apellido = p_apellido,
@@ -200,8 +202,8 @@ BEGIN
     IF v_count > 0 THEN
         -- Actualizamos relación
         UPDATE tbl_profesor_materia
-            id_profesor = p_id_profesor,
-            id_materia = p_id_materia
+            SET id_profesor = p_id_profesor,
+                id_materia = p_id_materia
         WHERE id_profesor = p_id_profesor;
     ELSE
         -- Insertamos relación
@@ -243,7 +245,7 @@ BEGIN
     END IF;
     -- Realizar la actualización
     UPDATE tbl_reporte
-        id_leccion = p_id_leccion,
+        SET id_leccion = p_id_leccion,
         fecha = p_fecha
     WHERE id_reporte = p_id_reporte;
     p_respuesta := 1; -- Éxito
@@ -622,7 +624,7 @@ BEGIN
         RETURNING id_estudiante INTO v_id_estudiante;
     ELSE
         -- Actualizar estudiante
-        UPDATE tbl_estudiante
+        UPDATE tbl_estudiante SET
             identificacion = p_identificacion,
             nombre = p_nombre,
             apellido = p_apellido,
@@ -811,7 +813,7 @@ BEGIN
         )
         RETURNING id_profesor INTO v_id_profesor;
     ELSE 
-        UPDATE tbl_profesor
+        UPDATE tbl_profesor SET
             identificacion = p_identificacion,
             nombre = p_nombre,
             apellido = p_apellido,
