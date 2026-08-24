@@ -1,3 +1,6 @@
+-- Limpieza de la base de datos
+@/scripts/sql_organizado/clean_schema.sql
+
 -- Instalación general ordenada
 
 @/scripts/sql_organizado/types.sql           
@@ -9,5 +12,7 @@
 @/scripts/sql_organizado/procedures.sql      
 @/scripts/sql_organizado/packages.sql        
 @/scripts/sql_organizado/triggers.sql        
---@/scripts/sql_organizado/inserts.sql        
-@/scripts/sql_organizado/otros.sql           
+@/scripts/sql_organizado/otros.sql
+
+-- Inserts
+@/scripts/sql_organizado/inserts/install_all_inserts.sql

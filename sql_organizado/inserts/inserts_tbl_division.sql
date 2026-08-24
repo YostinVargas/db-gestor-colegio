@@ -1,0 +1,9 @@
+-- Inserts para TBL_DIVISION
+-- Dependencias: Ninguna
+
+Insert into USR_GESTOREST.TBL_DIVISION (ID_DIVISION,NOMBRE) values ('DIV-1','A');
+Insert into USR_GESTOREST.TBL_DIVISION (ID_DIVISION,NOMBRE) values ('DIV-2','B');
+Insert into USR_GESTOREST.TBL_DIVISION (ID_DIVISION,NOMBRE) values ('DIV-3','C');
+Insert into USR_GESTOREST.TBL_DIVISION (ID_DIVISION,NOMBRE) values ('DIV-8','E');
+
+COMMIT;

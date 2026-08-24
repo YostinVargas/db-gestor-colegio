@@ -1,0 +1,6 @@
+-- Inserts para TBL_HORARIO
+-- Dependencias: TBL_SECCION_LECTIVA
+
+Insert into USR_GESTOREST.TBL_HORARIO (ID_SECCION_LECTIVA) values (164);
+
+COMMIT;

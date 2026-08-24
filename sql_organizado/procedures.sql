@@ -25,6 +25,7 @@ BEGIN
     SET id_tipo_asistencia = p_id_tipo_asistencia
     WHERE id_asistencia = p_id_asistencia;
     p_respuesta := 1; -- Éxito
+    COMMIT;
 EXCEPTION
     WHEN OTHERS THEN
         p_respuesta := -2; -- Error inesperado
@@ -47,6 +48,7 @@ UPDATE tbl_division SET
     WHERE
         id_division = p_id_division;
     p_respuesta := 1;
+    COMMIT;
 EXCEPTION
     WHEN OTHERS THEN
         ROLLBACK;
@@ -78,6 +80,7 @@ BEGIN
     WHERE
         id_estudiante = p_id_estudiante;
     p_respuesta := 1;
+    COMMIT;
 EXCEPTION
     WHEN OTHERS THEN
         ROLLBACK;
@@ -108,6 +111,7 @@ BEGIN
             id_seccion_lectiva_division = p_id_seccion_lectiva_division
         WHERE id_estudiante = p_id_estudiante;
         p_respuesta := 2; -- Cambio de sección
+        COMMIT;
     ELSE
         p_respuesta := 1; -- Ya estaba en la misma sección, no hizo falta cambio
     END IF;
@@ -115,13 +119,16 @@ EXCEPTION
     WHEN NO_DATA_FOUND THEN
         -- No tenía sección, se inserta
         INSERT INTO tbl_estudiante_seccion (
+            id_estudiante_seccion,
             id_estudiante,
             id_seccion_lectiva_division
         ) VALUES (
+            USR_GESTOREST.SEQ_ESTUDIANTE_SECCION.NEXTVAL,
             p_id_estudiante,
             p_id_seccion_lectiva_division
         );
         p_respuesta := 1;
+        COMMIT;
     WHEN OTHERS THEN
         ROLLBACK;
         p_respuesta := -1;
@@ -148,6 +155,7 @@ BEGIN
     WHERE
         id_materia = p_id_materia;
     p_respuesta := 1;
+    COMMIT;
 EXCEPTION
     WHEN OTHERS THEN
         ROLLBACK;
@@ -179,6 +187,7 @@ BEGIN
     WHERE
         id_profesor = p_id_profesor;
     p_respuesta := 1;
+    COMMIT;
 EXCEPTION
     WHEN OTHERS THEN
         ROLLBACK;
@@ -216,6 +225,7 @@ BEGIN
         );
     END IF;
     p_respuesta := 1;
+    COMMIT;
 EXCEPTION
     WHEN OTHERS THEN
         ROLLBACK;
@@ -249,6 +259,7 @@ BEGIN
         fecha = p_fecha
     WHERE id_reporte = p_id_reporte;
     p_respuesta := 1; -- Éxito
+    COMMIT;
 EXCEPTION
     WHEN OTHERS THEN
         p_respuesta := -2; -- Error inesperado
@@ -581,6 +592,7 @@ BEGIN
     INSERT INTO tbl_division ( nombre ) 
     VALUES ( p_nombre );
     p_respuesta := 1;
+    COMMIT;
 EXCEPTION
     WHEN OTHERS THEN
         ROLLBACK;
@@ -634,6 +646,7 @@ BEGIN
         WHERE id_estudiante = v_id_estudiante;
     END IF;
     p_respuesta := 1;
+    COMMIT;
 EXCEPTION
     WHEN OTHERS THEN
         ROLLBACK;
@@ -669,6 +682,7 @@ BEGIN
     VALUES (p_id_seccion_lectiva)
     RETURNING id_horario INTO p_id_horario;
     p_respuesta := 1;
+    COMMIT;
 EXCEPTION
     WHEN OTHERS THEN
         ROLLBACK;
@@ -747,6 +761,7 @@ BEGIN
     ELSE
         p_respuesta := 1;
     END IF;
+    COMMIT;
 EXCEPTION
     WHEN OTHERS THEN
         ROLLBACK;
@@ -773,6 +788,7 @@ BEGIN
                p_detalle,
                p_estado );
     p_respuesta := 1;
+    COMMIT;
 EXCEPTION
     WHEN OTHERS THEN
         ROLLBACK;
@@ -823,6 +839,7 @@ BEGIN
         WHERE id_profesor = v_id_profesor;
     END IF;
     p_respuesta := 1;
+    COMMIT;
 EXCEPTION
     WHEN OTHERS THEN
         ROLLBACK;
@@ -859,6 +876,7 @@ BEGIN
         );
         p_respuesta := 1;
     END IF;
+    COMMIT;
 EXCEPTION
     WHEN OTHERS THEN
         p_respuesta := -1;
@@ -899,6 +917,7 @@ BEGIN
         );
     END LOOP;
     p_respuesta := 1;
+    COMMIT;
 EXCEPTION
     WHEN OTHERS THEN
         p_respuesta := -1;
@@ -937,6 +956,7 @@ EXCEPTION
             p_id_grado
         );
         p_respuesta := 1; -- Insertado nuevo
+        COMMIT;
     WHEN OTHERS THEN
         p_respuesta := -1; -- Error
 END SP_GUARDAR_SECCION;
@@ -978,6 +998,7 @@ BEGIN
         END;
     END LOOP;
     p_respuesta := 1;
+    COMMIT;
 END;
 /
 
@@ -991,6 +1012,7 @@ END;
 BEGIN
     INSERT INTO tbl_tipo_asistencia ( nombre ) VALUES ( p_nombre );
     p_respuesta := 1;
+    COMMIT;
 EXCEPTION
     WHEN OTHERS THEN
         ROLLBACK;

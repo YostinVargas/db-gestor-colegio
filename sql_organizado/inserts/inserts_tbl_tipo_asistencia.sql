@@ -1,0 +1,8 @@
+-- Inserts para TBL_TIPO_ASISTENCIA
+-- Dependencias: Ninguna
+
+Insert into USR_GESTOREST.TBL_TIPO_ASISTENCIA (ID_TIPO_ASISTENCIA,NOMBRE) values (1,'Ausente');
+Insert into USR_GESTOREST.TBL_TIPO_ASISTENCIA (ID_TIPO_ASISTENCIA,NOMBRE) values (2,'Presente');
+Insert into USR_GESTOREST.TBL_TIPO_ASISTENCIA (ID_TIPO_ASISTENCIA,NOMBRE) values (3,'Justificado');
+
+COMMIT;
